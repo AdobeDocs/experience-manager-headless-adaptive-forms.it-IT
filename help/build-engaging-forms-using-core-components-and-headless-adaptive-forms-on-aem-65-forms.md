@@ -27,11 +27,9 @@ level_v2:
     internal-label: Beginner
 source-git-commit: 33435b2ff6c7ff5c936f9256889d1f85f977adfe
 workflow-type: tm+mt
-source-wordcount: 2301
+source-wordcount: '2314'
 ht-degree: 39%
-
 ---
-
 # Creare Forms coinvolgenti utilizzando componenti core e headless Forms adattivo su AEM 6.5 Forms {#build-engaging-forms-using-core-components-and-headless}
 
 <!-- This article and many others in this entire repo are completely missing the image ALT tags (descriptions) for each added image asset. That is impacting the CQI score for Experience Manager in a negative way. Be sure you take the time to add the required missing image ALT tags.  -->
@@ -119,7 +117,7 @@ In qualità di utente aziendale, utilizzerai l’editor di Forms adattivo e i re
    1. Seleziona il modello **Vuoto con Componenti core** dalla schermata di selezione del modello come mostrato di seguito e fai clic su **Avanti**.
       ![](/help/assets/creating-adaptive-form-6-5-select-blank-template.png){width="50%"}
 
-   1. Specifica `Contact us` come **Titolo** del modulo. Assicurati che il **Nome** del modulo sia `contact-us`.
+   1. Specifica `Contact us` come **Titolo** del modulo. Assicurarsi che il **Nome** del modulo sia `contact-us`.
       ![](/help/assets/creating-adaptive-form-65-specify-title.png){width="50%"}
 
    1. Fai clic su **Crea**. Viene visualizzata una finestra di dialogo.
@@ -516,7 +514,7 @@ Aggiorna la variante dei componenti nel progetto headless. Per modificare la var
 
 
    Questa modifica si verifica per gli utenti finali senza alcuna modifica alla definizione del modulo in AEM Forms Server ed è specifica per l’elemento headless
-canale in esame. Ad esempio, un canale web in questo laboratorio.
+   canale in esame. Ad esempio, un canale web in questo laboratorio.
 
    ![](/help/assets/aem65-lab-mui-style-update.png)
 
